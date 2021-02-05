@@ -22,3 +22,11 @@ Widgets / Controls
 - Dialogs
    - AlertDialog
    - TextFieldDialog
+
+Assist for widgets
+- ButtonAssist
+- SelectionControlAssist
+- ShadowAssist
+- SliderAssist
+- TextFieldAssist
+- TransitionAssist
