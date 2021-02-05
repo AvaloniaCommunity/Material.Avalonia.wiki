@@ -7,7 +7,7 @@ Main section
 
 Widgets / Controls
 - Buttons
-    - Button
+    - [Button](Button)
     - Floating Button
 - Switchable
    - CheckBox
