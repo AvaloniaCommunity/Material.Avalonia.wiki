@@ -1,4 +1,4 @@
-_Material.Avalonia Wiki pages is still WIP (work in progress)._
+_Material.Avalonia Wiki pages is still WIP (work in progress), Pages could not ready for show if they unclickable._
 
 Main section
 - [Main page](Home)
