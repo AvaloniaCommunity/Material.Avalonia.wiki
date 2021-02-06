@@ -1,5 +1,5 @@
 To use any of these styles, just insert the following setting to your button's tag:
-```
+```css
 Classes="STYLE_NAME"
 ```
 Where STYLE_NAME is the name of the style you want to add.
