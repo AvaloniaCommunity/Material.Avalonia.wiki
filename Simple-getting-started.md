@@ -30,7 +30,7 @@ The way to getting started with our styles library is pretty easy and very simil
     </StackPanel>
 </Window>
 ```
-* Run your application by press F5.
+* Run your application.
 
 Your application will appear an Window to following:
 
