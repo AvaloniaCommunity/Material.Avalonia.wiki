@@ -5,7 +5,7 @@ The way to getting started with our styles library is pretty easy and very simil
 * After that you can download our library from NuGet (`Install-Package Material.Avalonia`), or build our [dev-branch](https://github.com/AvaloniaUtils/material.avalonia/tree/dev) for try pre-release updates.
 > Do not forgot add references `Material.Styles`, `Material.Colors` and `Material.Ripple` to your new project if you want to use dev-branch prerelease.
 * Edit your App.xaml (or App.axaml) to following:
-```
+```xml
 <Application xmlns="https://github.com/avaloniaui"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
              xmlns:themes="clr-namespace:Material.Styles.Themes;assembly=Material.Styles"
@@ -19,7 +19,7 @@ The way to getting started with our styles library is pretty easy and very simil
 </Application>
 ```
 * Modify your MainWindow.xaml (or MainWindow.axaml) to following
-```
+```xml
 <Window ...
         xmlns:styles="clr-namespace:Material.Styles;assembly=Material.Styles"
         ...>
