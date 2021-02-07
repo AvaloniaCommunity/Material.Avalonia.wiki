@@ -8,8 +8,10 @@ Main section
 
 Widgets / Controls
 - Buttons
-    - [Button](Button)
-    - Floating Button
+   - [Button](Button)
+   - Floating Button
+- Inputs
+   - TextBox
 - Switchable
    - CheckBox
    - RadioButton
@@ -23,6 +25,10 @@ Widgets / Controls
 - Dialogs
    - AlertDialog
    - TextFieldDialog
+- Containers / Layouts
+   - ColorZone
+   - Card
+   - Expander
 
 Theming
 - Advanced Theming
