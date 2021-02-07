@@ -6,7 +6,7 @@
 
 ## Example
 Disable transitions in general by following:
-```
+```xml
 <Window ...
         xmlns:assists="clr-namespace:Material.Styles.Assists;assembly=Material.Styles"
         assists:TransitionAssist.DisableTransitions="True" >
@@ -15,7 +15,7 @@ Disable transitions in general by following:
 ```
 
 ## Example (Code-Behind)
-```
+```cs
 //Use next code on MainWindow will disables all widgets transitions on MainWindow.
 TransitionAssist.SetDisableTransitions(this, true);
 ```
