@@ -21,4 +21,19 @@ TransitionAssist.SetDisableTransitions(this, true);
 ```
 
 ## Tech notes
-After switch up `DisableTransitions` property, `TransitionAssist` will attach `notransitions` class to target and its children elements. If you wish your custom widgets support this feature, just create an style and selector with `.notransitions` class and do compatibity for your widgets.
+After switch up `DisableTransitions` property, `TransitionAssist` will attach `notransitions` class to target and its children elements. If you wish your custom widgets support this feature, just create an style and selector with `.notransitions` class and do compatibility for your widgets.
+
+## Supported widgets
+- Button (Contains floating button)
+- CheckBox
+- ComboBox (weakly supported since it have a few transitions)
+- ListBox
+- NavigationDrawer
+- ProgressBar (only determined with transition supported, indetermined state will supported on future updates)
+- RadioButton (only button-like, WIP)
+- ScrollBar (Modern and Mini supported)
+- Slider (Modern and Discrete supported)
+- ToggleButton
+- ToggleSwitch
+- TextBox (Filled and outline supported)
++ and your custom widgets if you did compatibility :P
