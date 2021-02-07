@@ -32,3 +32,30 @@ Notes: `[Light/Mid/Dark]Brush` define the different hues of the colour, and the 
 ```xml
 <TextBlock Foreground="{DynamicResource PrimaryHueMidBrush}" />
 ```
+
+# Light/Dark Specific Brush Names
+
+* MaterialDesignBackground
+* MaterialDesignPaper
+* MaterialDesignCardBackground
+* MaterialDesignToolBarBackground
+* MaterialDesignBody
+* MaterialDesignBodyLight
+* MaterialDesignColumnHeader
+* MaterialDesignCheckBoxOff
+* MaterialDesignCheckBoxDisabled
+* MaterialDesignTextBoxBorder
+* MaterialDesignDivider
+* MaterialDesignSelection
+* MaterialDesignFlatButtonClick
+* MaterialDesignFlatButtonRipple
+* MaterialDesignToolTipBackground
+* MaterialDesignChipBackground
+* MaterialDesignSnackbarBackground
+* MaterialDesignSnackbarMouseOver
+* MaterialDesignSnackbarRipple
+* MaterialDesignTextFieldBoxBackground
+* MaterialDesignTextFieldBoxHoverBackground
+* MaterialDesignTextFieldBoxDisabledBackground
+* MaterialDesignTextAreaBorder
+* MaterialDesignTextAreaInactiveBorder
