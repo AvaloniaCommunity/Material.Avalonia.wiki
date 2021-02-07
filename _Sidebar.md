@@ -28,7 +28,7 @@ Theming
 - [Brush Names](Brush-Names)
 
 Assist for widgets
-- ButtonAssist
+- [ButtonAssist](ButtonAssist)
 - SelectionControlAssist
 - ShadowAssist
 - SliderAssist
