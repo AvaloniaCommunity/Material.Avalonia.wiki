@@ -25,7 +25,7 @@ Widgets / Controls
 
 Theming
 - Advanced Theming
-- Brush Names
+- [Brush Names](Brush-Names)
 
 Assist for widgets
 - ButtonAssist
