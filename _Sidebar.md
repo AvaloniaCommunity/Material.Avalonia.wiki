@@ -4,6 +4,7 @@ Main section
 - [Main page](Home)
 - [Getting started](Simple-getting-started)
 - [Screenshots of Demo](Screenshots-of-Demo)
+- FAQ (frequently asked questions)
 
 Widgets / Controls
 - Buttons
@@ -34,5 +35,3 @@ Assist for widgets
 - SliderAssist
 - TextFieldAssist
 - TransitionAssist
-
-FAQ (frequently asked questions)
