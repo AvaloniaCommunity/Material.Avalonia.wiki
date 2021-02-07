@@ -29,4 +29,6 @@ Notes: `[Light/Mid/Dark]Brush` define the different hues of the colour, and the 
 
 ## Example Usage
 
-```<TextBlock Foreground="{DynamicResource PrimaryHueMidBrush}" />```
+```xml
+<TextBlock Foreground="{DynamicResource PrimaryHueMidBrush}" />
+```
