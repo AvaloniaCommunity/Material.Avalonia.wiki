@@ -43,9 +43,9 @@ This variant changes the color scheme to Primary Dark.
 This variant changes the color scheme to Accent.
 
 ![](https://github.com/AvaloniaUtils/material.avalonia/blob/dev/wiki/images/button/Accent_Outline.gif)
-## Tool button style
+## Flat button style
 Button with transparent background and colored feedbacks when pointer are hovering.
-#### Tool / Flat (use one of them only now, another one could be obsoleted and removed in future updates).
+#### Flat
 Uses the Primary color scheme.
 
 ![](https://github.com/AvaloniaUtils/material.avalonia/blob/dev/wiki/images/button/Primary_Tool.gif)
@@ -53,3 +53,5 @@ Uses the Primary color scheme.
 This variant changes the color scheme to Accent.
 
 ![](https://github.com/AvaloniaUtils/material.avalonia/blob/dev/wiki/images/button/Secondary_Tool.gif)
+
+#### Notes: We decided to remove `Tool` class because use `Flat` will better in Guidelines of Material Design. For more informations: https://material.io/archive/guidelines/components/buttons.html#buttons-button-types
