@@ -23,6 +23,10 @@ Widgets / Controls
    - AlertDialog
    - TextFieldDialog
 
+Theming
+- Advanced Theming
+- Brush Names
+
 Assist for widgets
 - ButtonAssist
 - SelectionControlAssist
