@@ -1,0 +1,24 @@
+## Summary
+`TransitionAssist` provides transitions and animations control. Since Material.Avalonia have a lot transitions and animations for better material design experiences, could affects performances of device. With this assist you can switch transitions and animations to minimize performance usages and power-saving.
+
+###### Available properties / settings
+`DisableTransitions`
+
+## Example
+Disable transitions in general by following:
+```
+<Window ...
+        xmlns:assists="clr-namespace:Material.Styles.Assists;assembly=Material.Styles"
+        assists:TransitionAssist.DisableTransitions="True" >
+    <!-- Your elements and widgets -->
+</Window>
+```
+
+## Example (Code-Behind)
+```
+//Use next code on MainWindow will disables all widgets transitions on MainWindow.
+TransitionAssist.SetDisableTransitions(this, true);
+```
+
+## Tech notes
+After switch up `DisableTransitions` property, `TransitionAssist` will attach `notransitions` class to target and its children elements. If you wish your custom widgets support this feature, just create an style and selector with `.notransitions` class and do compatibity for your widgets.
