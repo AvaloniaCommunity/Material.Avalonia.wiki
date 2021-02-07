@@ -1,9 +1,9 @@
 ## Summary
-ButtonAssist provides additional properties / settings for `<Button/>` and `<ToggleButton/>` widget with our styles library.
+`ButtonAssist` provides additional properties / settings for `<Button/>` and `<ToggleButton/>` widget with our styles library.
 
 ###### Available properties / settings
-- DefaultCornerRadius (readonly, default value is 4.0)
-- CornerRadius
+- `DefaultCornerRadius` (readonly, default value is 4.0)
+- `CornerRadius`
 
 ## Example
 Customize corner radius to 16dp for button:
