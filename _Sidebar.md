@@ -34,3 +34,5 @@ Assist for widgets
 - SliderAssist
 - TextFieldAssist
 - TransitionAssist
+
+FAQ (frequently asked questions)
