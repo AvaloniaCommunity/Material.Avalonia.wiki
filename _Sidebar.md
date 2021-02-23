@@ -9,7 +9,7 @@ Main section
 Widgets / Controls
 - Buttons
    - [Button](Button)
-   - Floating Button
+   - [Floating Button](Floating-Button)
 - Inputs
    - TextBox
 - Switchable
