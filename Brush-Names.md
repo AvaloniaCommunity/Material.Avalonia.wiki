@@ -34,28 +34,36 @@ Notes: `[Light/Mid/Dark]Brush` define the different hues of the colour, and the 
 ```
 
 # Light/Dark Specific Brush Names
+### Backgrounds
+* MaterialDesignBackground *- Absolute black or white background color*
+* MaterialDesignPaper *- Default background color of window*
+* MaterialDesignCardBackground *- Background color for card in casual cases, lighter than MaterialDesignPaper for more better visibility*
+* MaterialDesignToolBarBackground *- Background color for toolbar*
+* MaterialDesignToolTipBackground *- Background color for tooltips*
+* MaterialDesignTextFieldBoxBackground *- Background color for filled textfield*
 
-* MaterialDesignBackground
-* MaterialDesignPaper
-* MaterialDesignCardBackground
-* MaterialDesignToolBarBackground
-* MaterialDesignBody
-* MaterialDesignBodyLight
-* MaterialDesignColumnHeader
-* MaterialDesignCheckBoxOff
-* MaterialDesignCheckBoxDisabled
+### Foregrounds
+* MaterialDesignBody *- Default foreground color for most widgets*
+* MaterialDesignBodyLight *- Foreground color but more lighter (alternative foreground color)*
+* MaterialDesignColumnHeader *- Foreground color for DataGrid column headers*
+* MaterialDesignDivider *- Foreground color for separator and DataGrid inner separators*
+
+### Feedbacks
+* MaterialDesignCheckBoxOff *- Color for unchecked checkboxes*
+* MaterialDesignCheckBoxDisabled *- Color for disabled checkboxes*
+* MaterialDesignSelection *- Color for field selection*
+* MaterialDesignTextFieldBoxHoverBackground *- Background color for filled textfield when focused*
+* MaterialDesignTextFieldBoxDisabledBackground *- Background color for filled textfield when disabled*
+
+### Not used
+* MaterialDesignChipBackground *- Background color for chip*
+* MaterialDesignFlatButtonClick *- Color for flat button when click*
+* MaterialDesignFlatButtonRipple *- Ripple color for flat button*
+* MaterialDesignSnackbarBackground *- Background color for snackbar*
+* MaterialDesignSnackbarMouseOver *- Cursor over feedback color for snackbar*
+* MaterialDesignSnackbarRipple *- Ripple color for snackbar*
+
+### Unknown state
 * MaterialDesignTextBoxBorder
-* MaterialDesignDivider
-* MaterialDesignSelection
-* MaterialDesignFlatButtonClick
-* MaterialDesignFlatButtonRipple
-* MaterialDesignToolTipBackground
-* MaterialDesignChipBackground
-* MaterialDesignSnackbarBackground
-* MaterialDesignSnackbarMouseOver
-* MaterialDesignSnackbarRipple
-* MaterialDesignTextFieldBoxBackground
-* MaterialDesignTextFieldBoxHoverBackground
-* MaterialDesignTextFieldBoxDisabledBackground
 * MaterialDesignTextAreaBorder
 * MaterialDesignTextAreaInactiveBorder
