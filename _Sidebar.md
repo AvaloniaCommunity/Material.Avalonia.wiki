@@ -21,7 +21,7 @@ Widgets / Controls
    - ListBox
    - ComboBox
 - Pickers
-   - TimePicker
+   - [TimePicker](TimePicker)
    - DatePicker
 - Feedbacks
    - ProgressBar
