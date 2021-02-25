@@ -10,16 +10,10 @@ var dialog = DialogHelper.CreateTimePicker(new DateTimePickerDialogBuilderParams
 {
 	Borderless = true,
 	StartupLocation = WindowStartupLocation.CenterOwner,
-	NegativeResult = new DialogResult("cancel"),
 	PositiveButton = new DialogResultButton()
 	{
 		Content = "CONFIRM",
 		Result = "confirm",
-	},
-	NegativeButton = new DialogResultButton()
-	{
-		Content = "CANCEL",
-		Result = "cancel",
 	}
 });
 // Show TimePicker and await result
