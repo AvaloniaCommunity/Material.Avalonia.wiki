@@ -39,7 +39,7 @@ Theming
 
 Assist for widgets
 - [ButtonAssist](ButtonAssist)
-- SelectionControlAssist
+- [SelectionControlAssist](SelectionControlAssist)
 - ShadowAssist
 - SliderAssist
 - TextFieldAssist
