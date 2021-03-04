@@ -28,6 +28,7 @@ Widgets / Controls
 - Dialogs
    - AlertDialog
    - TextFieldDialog
+   - [CustomDialog](CustomDialog)
 - Containers / Layouts
    - ColorZone
    - Card
