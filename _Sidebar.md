@@ -5,6 +5,7 @@ Main section
 - [Getting started](Simple-getting-started)
 - [Screenshots of Demo](Screenshots-of-Demo)
 - FAQ (frequently asked questions)
+- Notes of changes APIs
 
 Widgets / Controls
 - Buttons
@@ -22,7 +23,7 @@ Widgets / Controls
    - ComboBox
 - Pickers
    - [TimePicker](TimePicker)
-   - DatePicker
+   - [DatePicker](DatePicker)
 - Feedbacks
    - ProgressBar
 - Dialogs
