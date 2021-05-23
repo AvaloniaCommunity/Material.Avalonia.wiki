@@ -26,6 +26,7 @@ Widgets / Controls
    - [DatePicker](DatePicker)
 - Feedbacks
    - ProgressBar
+   - Snackbar
 - Dialogs
    - AlertDialog
    - TextFieldDialog
