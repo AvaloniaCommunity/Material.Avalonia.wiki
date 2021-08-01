@@ -35,6 +35,7 @@ Widgets / Controls
    - ColorZone
    - Card
    - Expander
+- [DataGrid](DataGrid)
 
 Theming
 - Advanced Theming
