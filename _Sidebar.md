@@ -6,6 +6,7 @@ Main section
 - [Screenshots of Demo](Screenshots-of-Demo)
 - FAQ (frequently asked questions)
 - Notes of changes APIs
+- [Nightly builds](Using-nightly-build-feed)
 
 Widgets / Controls
 - Buttons
