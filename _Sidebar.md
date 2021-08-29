@@ -39,7 +39,7 @@ Widgets / Controls
 - [DataGrid](DataGrid)
 
 Theming
-- Advanced Theming
+- [Advanced Theming](Advanced-Theming)
 - [Brush Names](Brush-Names)
 
 Assist for widgets
