@@ -38,9 +38,6 @@ ITheme theme = Theme.Create(baseTheme, primaryColor, secondaryColor);
 ## Changing the theme
 Prior to version 2.6.0 the `PaletteHelper` class provided methods for modifying the theme. These methods are now obsolete in favor of the new `GetTheme` and `SetTheme` methods on `PaletteHelper`. To change the theme simply get the existing `ITheme`, modify this theme object, and then simply set it with `PaletteHelper.SetTheme`. Similar to this:
 ```C#
-using MaterialDesignColors;
-using MaterialDesignThemes.Wpf;
-...
 var paletteHelper = new PaletteHelper();
 //Retrieve the app's existing theme
 ITheme theme = paletteHelper.GetTheme();
