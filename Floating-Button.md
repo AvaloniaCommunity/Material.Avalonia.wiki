@@ -4,7 +4,7 @@ Floating button (or FAB - Floating Action Button) is a button that represents pr
 ###### Available properties / settings
 `IsExtended` - Change state of floating button.
 
-> Warning: method `CreateFloatingButton` has removed since 21 Dec 2021. You can use `FloatingButtonBuilder` instead.
+> Warning: method `CreateFloatingButton` has removed since 21 Dec 2021. You can use [FloatingButtonBuilder](../FloatingButtonBuilder) instead.
 > For more information about this, please [look this issue](https://github.com/AvaloniaCommunity/Material.Avalonia/issues/127).
 
 ## Available variants of widget:
