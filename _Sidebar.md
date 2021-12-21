@@ -42,6 +42,9 @@ Theming
 - [Advanced Theming](Advanced-Theming)
 - [Brush Names](Brush-Names)
 
+Builders
+- FloatingButtonBuilder
+
 Assist for widgets
 - [ButtonAssist](ButtonAssist)
 - [SelectionControlAssist](SelectionControlAssist)
