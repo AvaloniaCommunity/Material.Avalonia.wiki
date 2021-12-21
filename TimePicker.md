@@ -1,5 +1,5 @@
 > Warning: You have to install an package named `Material.Dialog` to your project for use this widget / feature.<br/>
-> Warning: This feature are available in `dev` branch only, it will be shipped to `master` branch when ready for update!
+
 ## Summary
 TimePicker is a dialog, represents feature of picking time. This feature are ready for use since commit-[1f782629bdfb7eba034e00da37781e4470fb83fc](https://github.com/AvaloniaUtils/material.avalonia/commit/1f782629bdfb7eba034e00da37781e4470fb83fc).
 
