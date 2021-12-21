@@ -43,7 +43,7 @@ Theming
 - [Brush Names](Brush-Names)
 
 Builders
-- FloatingButtonBuilder
+- [FloatingButtonBuilder](FloatingButtonBuilder)
 
 Assist for widgets
 - [ButtonAssist](ButtonAssist)
