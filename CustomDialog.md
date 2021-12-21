@@ -1,5 +1,4 @@
 > Warning: You have to install an package named `Material.Dialog` to your project for use this widget / feature.<br/>
-> Warning: This feature are available in `dev` branch only, it will be shipped to `master` branch when ready for update!<br/>
 > This page is still incomplete!
 
 ## Summary
