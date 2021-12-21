@@ -4,13 +4,8 @@ Floating button (or FAB - Floating Action Button) is a button that represents pr
 ###### Available properties / settings
 `IsExtended` - Change state of floating button.
 
-###### Static methods
-```csharp 
-public static FloatingButton CreateFloatingButton (MaterialIconKind iconKind, string text = null)
-// Create floating button with internal template.
-// Element name of icons is PART_Icon, uses type MaterialIcon
-// Element name of text is PART_AdditionalText, uses type TextBlock
-```
+> Warning: method `CreateFloatingButton` has removed since 21 Dec 2021. You can use `FloatingButtonBuilder` instead.
+> For more information about this, please [look this issue](https://github.com/AvaloniaCommunity/Material.Avalonia/issues/127).
 
 ## Available variants of widget:
 - Regular (56dp, no classes)
