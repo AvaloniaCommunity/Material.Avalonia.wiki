@@ -26,7 +26,7 @@ Widgets / Controls
    - [TimePicker](TimePicker)
    - [DatePicker](DatePicker)
 - Feedbacks
-   - ProgressBar
+   - [ProgressBar](ProgressBar)
    - Snackbar
 - Dialogs
    - AlertDialog
