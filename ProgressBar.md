@@ -5,7 +5,7 @@ Classes="STYLE_NAME"
 Where STYLE_NAME is the name of the style you want to add.
 
 ## Regular progress bar style (Additional classes not required)
-Uses the Primary Mid color scheme, horizontal progress indicator by default. (Default style)
+Uses the Primary Dark color scheme, background using primary light color scheme, and horizontal progress indicator by default. (Default style)
 
 ![ProgressBar Horizontal Preview Pic](https://github.com/AvaloniaCommunity/Material.Avalonia/raw/dev/wiki/images/progress-indicator/progressbar-horizontal.gif)
 
@@ -16,7 +16,7 @@ Uses the Primary Mid color scheme, horizontal progress indicator by default. (De
 
 ## Circular progress bar style
 #### Circle
-Uses the Primary Mid color scheme.
+Uses the Primary Dark color scheme.
 
 ![Circular Progress indicator Preview Pic](https://github.com/AvaloniaCommunity/Material.Avalonia/raw/dev/wiki/images/progress-indicator/progress-circle-default.gif)
 
