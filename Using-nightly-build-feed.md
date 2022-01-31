@@ -12,6 +12,7 @@ Use NuGet feed to get nightly builds (Screenshots for JetBrains Rider)
 6. Update selected package
 
 You are ready to go with pre-release updates for now!
+> Tips: NuGet wont update packages automatically. So you have to update it manually after any changes by following step 5.
 
 Use Github feed to get nightly builds
 -----
