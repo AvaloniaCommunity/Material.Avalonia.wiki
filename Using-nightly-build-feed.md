@@ -1,6 +1,6 @@
 Nightly builds now are available on main [NuGet feed](https://www.nuget.org/packages/Material.Avalonia/) and [Github feed](https://github.com/AvaloniaCommunity/Material.Avalonia/packages/572265). After any push commits to dev-branch will notify Github Actions to build and publish the artifacts to NuGet and Github feed automatically.
 
-Use NuGet feed to get nightly builds (Screenshots for JetBrains Rider)
+Use NuGet feed to get nightly builds <!-- (Screenshots for JetBrains Rider) -->
 -----
 > Those tips are suitable for JetBrains Rider or Visual Studio. Visual Studio Code will have some differences.
 
