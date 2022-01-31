@@ -1,10 +1,19 @@
 ## Getting started
 
 The way to getting started with our styles library is pretty easy and very similar like [MDIX](https://github.com/MaterialDesignInXAML/MaterialDesignInXamlToolkit/wiki/Super-Quick-Start) and [Mahapps.Metro](https://github.com/MahApps/MahApps.Metro/wiki/Quick-Start). 
-* First step is create AvaloniaUI Application
-* After that you can download our library from NuGet (`Install-Package Material.Avalonia`), or build our [dev-branch](https://github.com/AvaloniaUtils/material.avalonia/tree/dev) for try pre-release updates.
-> Do not forgot add references `Material.Styles`, `Material.Colors` and `Material.Ripple` to your new project if you want to use dev-branch prerelease.
-* Edit your App.xaml (or App.axaml) to following:
+1. First step is create AvaloniaUI Application
+2. After that you can download our library from NuGet (`Install-Package Material.Avalonia`), or use dev-branch releases by [following this documentation](https://github.com/AvaloniaCommunity/Material.Avalonia/wiki/Using-nightly-build-feed). The alternative way to use dev-branch is build it by yourself.
+
+<!-- TODO: Add more detailed information about build dev-branch yourself -->
+<!-- Obsoleted documentation are wrapped with comment area -->
+<!--
+ or build our [dev-branch](https://github.com/AvaloniaUtils/material.avalonia/tree/dev) for try pre-release updates.
+> ~~Do not forgot add references `Material.Styles`, `Material.Colors` and `Material.Ripple` to your new project if you want to use dev-branch prerelease.~~
+> 
+> You can [follow this documentation](https://github.com/AvaloniaCommunity/Material.Avalonia/wiki/Using-nightly-build-feed), if you want to use dev-branch library! This way will much easier to deploy Material.Avalonia dev-branch.
+-->
+
+3. Edit your App.xaml (or App.axaml) to following:
 ```xml
 <Application xmlns="https://github.com/avaloniaui"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
@@ -18,7 +27,7 @@ The way to getting started with our styles library is pretty easy and very simil
     </Application.Styles>
 </Application>
 ```
-* Modify your MainWindow.xaml (or MainWindow.axaml) to following
+4. Modify your MainWindow.xaml (or MainWindow.axaml) to following
 ```xml
 <Window ...
         xmlns:styles="clr-namespace:Material.Styles;assembly=Material.Styles"
@@ -30,7 +39,7 @@ The way to getting started with our styles library is pretty easy and very simil
     </StackPanel>
 </Window>
 ```
-* Run your application.
+5. Run your application.
 
 Your application will appear an Window to following:
 
