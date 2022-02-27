@@ -58,3 +58,6 @@ theme.PrimaryMid = new ColorPair(Colors.Brown, Colors.White);
 //Change the app's current theme
 paletteHelper.SetTheme(theme);
 ```
+
+## Migrating 2.5 -> 3.0
+TODO
