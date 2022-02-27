@@ -5,7 +5,7 @@ Main section
 - [Getting started](Simple-getting-started)
 - [Screenshots of Demo](Screenshots-of-Demo)
 - FAQ (frequently asked questions)
-- Notes of changes APIs
+- [Breaking changes](Breaking-changes)
 - [Nightly builds](Using-nightly-build-feed)
 
 Widgets / Controls
