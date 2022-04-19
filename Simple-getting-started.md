@@ -2,8 +2,6 @@
 
 The way to getting started with our styles library is pretty easy and similar like [MDIX](https://github.com/MaterialDesignInXAML/MaterialDesignInXamlToolkit/wiki/Super-Quick-Start) and [Mahapps.Metro](https://github.com/MahApps/MahApps.Metro/wiki/Quick-Start). 
 
-### For newer version (3.0.0-rc0 or newer)
-
 1. First step is create AvaloniaUI Application
 2. After that you can install our library from NuGet (`Install-Package Material.Avalonia`), or use `dev-branch` releases by [following this documentation](https://github.com/AvaloniaCommunity/Material.Avalonia/wiki/Using-nightly-build-feed). The alternative way to use `dev-branch` releases is build it by yourself.
 
@@ -22,8 +20,17 @@ The way to getting started with our styles library is pretty easy and similar li
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
              xmlns:themes="clr-namespace:Material.Styles.Themes;assembly=Material.Styles"
              x:Class="Your.Avalonia.Application.App">
+    <!-- Use above one if you are using Material.Avalonia 3.0.0-rc0 or newer -->
     <Application.Styles>
       <themes:MaterialTheme BaseTheme="Light" PrimaryColor="Teal" SecondaryColor="Amber" />
+    </Application.Styles>
+
+    <!-- or this one if you are using v2 library -->
+    <Application.Resources>
+        <themes:BundledTheme BaseTheme="Light" PrimaryColor="Teal" SecondaryColor="Amber"/>
+    </Application.Resources>
+    <Application.Styles>
+      <StyleInclude Source="avares://Material.Avalonia/Material.Avalonia.Templates.xaml" />
     </Application.Styles>
 </Application>
 ```
@@ -45,5 +52,5 @@ Your application will appear an Window to following:
 
 ![Hello-World-Window](https://github.com/AvaloniaUtils/material.avalonia/raw/dev/wiki/images/hello-world-window.png)
 
-### For older version (v2)
+
 <!-- TODO: Copypasta :P just kidding -->
