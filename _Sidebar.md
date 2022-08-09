@@ -2,7 +2,7 @@ _Material.Avalonia Wiki pages is still WIP (work in progress), Pages could not r
 
 Main section
 - [Main page](Home)
-- [Getting started](Simple-getting-started)
+- [Getting started](Getting-started)
 - [Screenshots of Demo](Screenshots-of-Demo)
 - FAQ (frequently asked questions)
 - [Breaking changes](Breaking-changes)
