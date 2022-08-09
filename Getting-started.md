@@ -29,7 +29,7 @@ The way to getting started with our styles library is pretty easy and similar li
 
 ## Using different style loaders
 ### MaterialTheme (`3.0.0-*` and higher)
-> This guide suitable only for 3.0.0-* or higher. If you use 2.5.* or lover version, read here.
+> This guide suitable only for `3.0.0-*` or higher. If you use `2.5.*` or lover version, read [here](#bundledtheme-100-and-higher)..
 
 1. Edit `Application.Styles` section in `App.xaml` file:
 
