@@ -38,11 +38,15 @@ The way to getting started with our styles library is pretty easy and similar li
           xmlns:themes="clr-namespace:Material.Styles.Themes;assembly=Material.Styles"
           ...>
           <Application.Styles>
-              <themes:MaterialTheme BaseTheme="Dark" PrimaryColor="Purple" SecondaryColor="Lime" />
+              <themes:MaterialTheme PrimaryColor="Purple" SecondaryColor="Lime" />
           </Application.Styles>
       </Application>
       ```
-   > If you get the error `Cannot resolve symbol MaterialTheme`, make sure you have installed the correct version (3.0.0-* or higher).
+   Base theme (`Dark` or `Light`) can be specified in `Application` element (via `RequestedThemeMode` property). `MaterialTheme` will inherit this value. 
+   Also, you can specify `BaseTheme` for `MaterialTheme` itself. If none of this property specified, app will use OS theme.
+   > `RequestedThemeMode` available only for Avalonia `11.0.0-preview*` or higher
+
+   > :warning: If you get the error `Cannot resolve symbol MaterialTheme`, make sure you have installed the correct version (3.0.0-* or higher).
 
 ## BundledTheme (`1.0.0` and higher)
 > Deprecated in favor of `MaterialTheme` which available from `3.0.0-*`.
