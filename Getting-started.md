@@ -25,7 +25,7 @@ The way to getting started with our styles library is pretty easy and similar li
 
    Your application will appear an Window to following:
 
-   ![Hello-World-Window](https://github.com/AvaloniaUtils/material.avalonia/raw/dev/wiki/images/hello-world-window.png)
+   ![Hello-World-Window](https://github.com/AvaloniaUtils/material.avalonia/raw/master/wiki/images/hello-world-window.png)
 
 ## Using different style loaders
 ### MaterialTheme (`3.0.0-*` and higher)

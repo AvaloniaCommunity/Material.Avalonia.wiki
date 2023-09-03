@@ -12,4 +12,4 @@ Customize corner radius to 16dp for button:
 ```xml
 <Button Content="Custom corner radius" assist:ButtonAssist.CornerRadius="16"/>
 ```
-![](https://github.com/AvaloniaUtils/material.avalonia/raw/dev/wiki/images/button-assist/example.png)
+![](https://github.com/AvaloniaUtils/material.avalonia/raw/master/wiki/images/button-assist/example.png)
