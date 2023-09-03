@@ -1,69 +1,78 @@
-> Since our styles colour system are come from [MDIX](https://github.com/MaterialDesignInXAML/MaterialDesignInXamlToolkit), so they doesn't have differents except namespaces.
-
 Sometimes you may want to use the brushes from our styles library directly in your Avalonia XAML. Typically you'll use them as dynamic resources, so they will synchronize with the current material palette.
+
+> **Note**  
+> Brush names changed in 3.0.0 version. New and old names listed [here](https://github.com/AvaloniaCommunity/Material.Avalonia/pull/286#issuecomment-1701399523).  
+> We also provide a compatibility styles, so your app should work as before.  
+> But you should update you brushes, since old one declared as obsolete and will be removed in 4.0 version.  
 
 # Palette Brush Names
 
-## Primary Colour
+## Primary Color
 
-* PrimaryHueLightBrush
-* PrimaryHueLightForegroundBrush
-* PrimaryHueMidBrush
-* PrimaryHueMidForegroundBrush
-* PrimaryHueDarkBrush
-* PrimaryHueDarkForegroundBrush
+* MaterialPrimaryLightBrush
+* MaterialPrimaryLightForegroundBrush
+* MaterialPrimaryMidBrush
+* MaterialPrimaryMidForegroundBrush
+* MaterialPrimaryDarkBrush
+* MaterialPrimaryForegroundBrush
 
-Notes: `[Light/Mid/Dark]Brush` define the different hues of the colour, and the `[Light/Mid/Dark]ForegroundBrush` define a foreground colour which will show up clearly on that hue.
+> **Note**  
+> `[Light/Mid/Dark]Brush` define the different hues of the colour, and the `[Light/Mid/Dark]ForegroundBrush` define a foreground color which will show up clearly on that hue.
 
 
-## Secondary Colour
+## Secondary Color
 
-* SecondaryHueLightBrush
-* SecondaryHueLightForegroundBrush
-* SecondaryHueMidBrush
-* SecondaryHueMidForegroundBrush
-* SecondaryHueDarkBrush
-* SecondaryHueDarkForegroundBrush
+* MaterialSecondaryLightBrush
+* MaterialSecondaryLightForegroundBrush
+* MaterialSecondaryMidBrush
+* MaterialSecondaryMidForegroundBrush
+* MaterialSecondaryDarkBrush
+* MaterialSecondaryDarkForegroundBrush
 
-Notes: `[Light/Mid/Dark]Brush` define the different hues of the colour, and the `[Light/Mid/Dark]ForegroundBrush` define a foreground colour which will show up clearly on that hue.
+> **Note**  
+> `[Light/Mid/Dark]Brush` define the different hues of the colour, and the `[Light/Mid/Dark]ForegroundBrush` define a foreground colour which will show up clearly on that hue.
 
 ## Example Usage
 
 ```xml
-<TextBlock Foreground="{DynamicResource PrimaryHueMidBrush}" />
+<TextBlock Foreground="{DynamicResource MaterialPrimaryMidForegroundBrush}" 
+    Background="{DynamicResource MaterialPrimaryMidBrush}"/>
 ```
 
 # Light/Dark Specific Brush Names
+
+> **Note**  
+> For every **Material**Name**Brush** there is also corresponding **Material**Name**Color** color defined at resources. 
 ### Backgrounds
-* MaterialDesignBackground *- Absolute black or white background color*
-* MaterialDesignPaper *- Default background color of window*
-* MaterialDesignCardBackground *- Background color for card in casual cases, lighter than MaterialDesignPaper for more better visibility*
-* MaterialDesignToolBarBackground *- Background color for toolbar*
-* MaterialDesignToolTipBackground *- Background color for tooltips*
-* MaterialDesignTextFieldBoxBackground *- Background color for filled textfield*
+* MaterialBackgroundBrush *- Absolute black or white background color*
+* MaterialPaperBrush *- Default background color of window*
+* MaterialCardBackgroundBrush *- Background color for card in casual cases, lighter than MaterialDesignPaper for more better visibility*
+* MaterialToolBarBackgroundBrush *- Background color for toolbar*
+* MaterialToolTipBackgroundBrush *- Background color for tooltips*
+* MaterialTextFieldBoxBackgroundBrush *- Background color for filled textfield*
 
 ### Foregrounds
-* MaterialDesignBody *- Default foreground color for most widgets*
-* MaterialDesignBodyLight *- Foreground color but more lighter (alternative foreground color)*
-* MaterialDesignColumnHeader *- Foreground color for DataGrid column headers*
-* MaterialDesignDivider *- Foreground color for separator and DataGrid inner separators*
+* MaterialBodyBrush *- Default foreground color for most widgets*
+* MaterialBodyLightBrush *- Foreground color but more lighter (alternative foreground color)*
+* MaterialColumnHeaderBrush *- Foreground color for DataGrid column headers*
+* MaterialDividerBrush *- Foreground color for separator and DataGrid inner separators*
 
 ### Feedbacks
-* MaterialDesignCheckBoxOff *- Color for unchecked checkboxes*
-* MaterialDesignCheckBoxDisabled *- Color for disabled checkboxes*
-* MaterialDesignSelection *- Color for field selection*
-* MaterialDesignTextFieldBoxHoverBackground *- Background color for filled textfield when focused*
-* MaterialDesignTextFieldBoxDisabledBackground *- Background color for filled textfield when disabled*
+* MaterialCheckBoxOffBrush *- Color for unchecked checkboxes*
+* MaterialCheckBoxDisabledBrush *- Color for disabled checkboxes*
+* MaterialSelectionBrush *- Color for field selection*
+* MaterialTextFieldBoxHoverBackgroundBrush *- Background color for filled textfield when focused*
+* MaterialTextFieldBoxDisabledBackgroundBrush *- Background color for filled textfield when disabled*
 
 ### Not used
-* MaterialDesignChipBackground *- Background color for chip*
-* MaterialDesignFlatButtonClick *- Color for flat button when click*
-* MaterialDesignFlatButtonRipple *- Ripple color for flat button*
-* MaterialDesignSnackbarBackground *- Background color for snackbar*
-* MaterialDesignSnackbarMouseOver *- Cursor over feedback color for snackbar*
-* MaterialDesignSnackbarRipple *- Ripple color for snackbar*
+* MaterialChipBackgroundBrush *- Background color for chip*
+* MaterialFlatButtonClickBrush *- Color for flat button when click*
+* MaterialFlatButtonRippleBrush *- Ripple color for flat button*
+* MaterialSnackbarBackgroundBrush *- Background color for snackbar*
+* MaterialSnackbarMouseOverBrush  *- Cursor over feedback color for snackbar*
+* MaterialSnackbarRippleBrush *- Ripple color for snackbar*
 
 ### Unknown state
-* MaterialDesignTextBoxBorder
-* MaterialDesignTextAreaBorder
-* MaterialDesignTextAreaInactiveBorder
+* MaterialTextBoxBorderBrush
+* MaterialTextAreaBorderBrush
+* MaterialTextAreaInactiveBorderBrush
