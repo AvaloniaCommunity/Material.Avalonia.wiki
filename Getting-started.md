@@ -27,6 +27,8 @@ The way to getting started with our styles library is pretty easy and similar li
 
    ![Hello-World-Window](https://github.com/AvaloniaUtils/material.avalonia/raw/master/wiki/images/hello-world-window.png)
 
+   Also, community member @buzzware published a complete minimal project at [this repository](https://github.com/buzzware/AvaloniaMaterialTest). You can use it as a starting point.
+
 ## Using different style loaders
 ### MaterialTheme (`3.0.0-*` and higher)
 > This guide suitable only for `3.0.0-*` or higher. If you use `2.5.*` or lover version, read [here](#bundledtheme-100-and-higher)..
