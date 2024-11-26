@@ -2,11 +2,28 @@
 There are several entry points for getting started with Material themes for your application.
 They all rely on the fact that you must add an element to your `App.axaml` file in the `Application.Resources` section.
 - `MaterialTheme` - If you don't plan to change the theme and just want to set the colors you want on startup
+- `CustomMaterialTheme` - If you would prefer to use custom primary and second colors
 - `MaterialThemeBase` - If you want to control your theme and load it by yourself
 
 ### MaterialTheme
 Actually this is a wrapper for `MaterialThemeBase` that helps you to set up your theme with `BaseTheme`, `PrimaryColor`, `SecondaryColor` properties.  
 You can still use the `CurrentTheme` property, but this is not the recommended use of this element.
+
+### CustomMaterialTheme
+This is an analogue of `MaterialTheme` which allows you to setup custom colors for `PrimaryColor` and `SecondaryColor`.  
+If you need different colors for light and dark theme, the CustomMaterialTheme supports individual resources for light and dark theme.
+```xaml
+<themes:CustomMaterialTheme>
+  <themes:CustomMaterialTheme.Palettes>
+    <themes:CustomMaterialThemeResources x:Key="Dark"
+                                PrimaryColor="#4BEB59"
+                                SecondaryColor="#04C9F0" />
+    <themes:CustomMaterialThemeResources x:Key="Light"
+                                PrimaryColor="#29964A"
+                                SecondaryColor="#0271A4" />
+  </themes:CustomMaterialTheme.Palettes>
+</themes:CustomMaterialTheme>
+```
 
 ### MaterialThemeBase
 Entry point of new Material.Avalonia theme and styles system. You can control application theme by setting value of `CurrentTheme` property.  
