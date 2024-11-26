@@ -45,7 +45,8 @@ The way to getting started with our styles library is pretty easy and similar li
       </Application>
       ```
    Base theme (`Dark` or `Light`) can be specified in `Application` element (via `RequestedThemeMode` property). `MaterialTheme` will inherit this value. 
-   Also, you can specify `BaseTheme` for `MaterialTheme` itself. If none of this property specified, app will use OS theme.
+   Also, you can specify `BaseTheme` for `MaterialTheme` itself. If none of this property specified, app will use OS theme.  
+   If you need more options for setting up the theme refer to [advanced theming](https://github.com/AvaloniaCommunity/Material.Avalonia/wiki/Advanced-Theming) page.
    > `RequestedThemeMode` available only for Avalonia `11.0.0-preview*` or higher
 
    > :warning: If you get the error `Cannot resolve symbol MaterialTheme`, make sure you have installed the correct version (3.0.0-* or higher).
