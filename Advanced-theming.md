@@ -148,13 +148,13 @@ Or you can create and use a new style and put in **after** `MaterialTheme` in `A
   </Style>
 </Application.Styles>
 ```
-List of brushes which Material.Avalonia uses located [here](../Brush-Names).
+List of brushes which Material.Avalonia uses located [here](https://github.com/AvaloniaCommunity/Material.Avalonia/wiki/Brush-Names).
 
 ---
 ## Migrating 2.5 -> 3.0
 Actually there is no breaking changes in this update. We make many things obsoleted, but it should work fine with the new version. Except:  
 1. If you use anything related to `MaterialDesignColor.*.xaml` files, `Swatch` and `Hue` classes you need to rework your system, cuz these things removed.  
-2. If you use `SecondaryAccentBrush`, `SecondaryAccentForegroundBrush`, `ValidationErrorColor` you need to switch to proper brushed defined at [wiki](../Brush-Names).
+2. If you use `SecondaryAccentBrush`, `SecondaryAccentForegroundBrush`, `ValidationErrorColor` you need to switch to proper brushed defined at [wiki](https://github.com/AvaloniaCommunity/Material.Avalonia/wiki/Brush-Names).
 
 If no there is migration tips:
 1. If you use only `BundledTheme` before (and do not manipulate theme by yourself) then this has backward compability 100%.  
